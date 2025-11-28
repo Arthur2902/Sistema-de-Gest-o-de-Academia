@@ -1,0 +1,14 @@
+com\gymsystem\util\ConexaoDB.class
+com\gymsystem\controller\AuthServlet.class
+com\gymsystem\model\Historico.class
+com\gymsystem\dao\HistoricoDAO.class
+com\gymsystem\controller\AlunoServlet.class
+com\gymsystem\util\SecurityUtil.class
+com\gymsystem\dao\UsuarioDAO.class
+com\gymsystem\model\Usuario.class
+com\gymsystem\model\Aluno.class
+com\gymsystem\controller\AuthFilter.class
+com\gymsystem\dao\FichaTreinoDAO.class
+com\gymsystem\dao\AlunoDAO.class
+com\gymsystem\controller\FichaServlet.class
+com\gymsystem\model\FichaTreino.class

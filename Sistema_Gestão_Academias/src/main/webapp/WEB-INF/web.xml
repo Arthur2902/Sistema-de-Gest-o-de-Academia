@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>GymSystem</display-name>
+    
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+    
+    <servlet>
+        <servlet-name>AuthServlet</servlet-name>
+        <servlet-class>com.gymsystem.controller.AuthServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthServlet</servlet-name>
+        <url-pattern>/auth</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AlunoServlet</servlet-name>
+        <servlet-class>com.gymsystem.controller.AlunoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AlunoServlet</servlet-name>
+        <url-pattern>/aluno</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>FichaServlet</servlet-name>
+        <servlet-class>com.gymsystem.controller.FichaServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FichaServlet</servlet-name>
+        <url-pattern>/ficha</url-pattern>
+    </servlet-mapping>
+
+</web-app>
